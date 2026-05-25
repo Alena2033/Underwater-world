@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Информация о дельфинах</title>
+    <style>
+        body {
+            background-color: #f0f8ff;
+            text-align: center;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+        a {
+            margin: 10px;
+            text-decoration: none;
+            font-size: 18px;
+            color: #1e90ff;
+            display: inline-block;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            color: #2c3e50;
+        }
+        h2 {
+            color: #3498db;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+        }
+        p {
+            line-height: 1.6;
+            text-align: justify;
+            margin-bottom: 20px;
+        }
+        ul {
+            text-align: left;
+            margin-left: 20px;
+        }
+        .navigation {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+        }
+        .dolphin-image {
+            width: 100%;
+            max-width: 600px;
+            height: auto;
+            display: block;
+            margin: 25px auto;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+        }
+        .image-caption {
+            font-style: italic;
+            color: #666;
+            font-size: 0.9em;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Дельфины: умные и дружелюбные обитатели морей</h1>
+
+        <div>
+            <img src="https://img.freepik.com/free-photo/view-dolphin-swimming-water_23-2150674881.jpg?semt=ais_hybrid&w=740&q=80" alt="Дельфин выпрыгивает из воды" class="dolphin-image">
+        </div>
+
+        <section>
+            <h2>Где обитают дельфины?</h2>
+            <p>Дельфины широко распространены по всему Мировому океану. Большинство видов предпочитают тёплые воды тропических зон, но некоторые, например гладкий китовый дельфин, комфортно чувствуют себя в более холодном климате. Они встречаются как в открытых водах, так и вблизи побережья.</p>
+        </section>
+
+        <section>
+            <h2>Питание и охота</h2>
+            <p>Основу рациона дельфинов составляют рыба и кальмары. Они охотятся стаями, используя сложные стратегии: окружают косяки рыбы и по очереди атакуют добычу. Некоторые виды, такие как косатки, охотятся на крупных млекопитающих — тюленей, молодых китов и даже акул.</p>
+        </section>
+
+        <section>
+            <h2>Интеллект и общение</h2>
+            <p>Дельфины считаются одними из самых умных животных на планете. У них большой мозг относительно размера тела, сложная социальная структура и развитая система коммуникации. Они используют ультразвуковые сигналы для эхолокации и разнообразные звуки для общения друг с другом.</p>
+        </section>
+
+        <section>
+            <h2>Интересные факты</h2>
+            <ul>
+                <li>Спят с одним открытым глазом — одно полушарие мозга спит, другое бодрствует.</li>
+                <li>Могут узнавать себя в зеркале — признак самосознания.</li>
+                <li>У каждого дельфина есть «имя» — уникальный свист, на который он откликается.</li>
+                <li>Развивают скорость до 55 км/ч.</li>
+                <li>Помогают людям: известны случаи, когда дельфины спасали тонущих людей или предупреждали о приближении акул.</li>
+            </ul>
+        </section>
+
+        <section class="navigation">
+            <span>Вернуться к:</span>
+            <nav>
+                <a href="Главная страница.html">Главная страница</a>
+                <a href="Морской конек.html">Морской конёк</a>
+                <a href="Медуза.html">Медуза</a>
+                <a href="Информация.html">Информация</a>
+            </nav>
+        </section>
+    </div>
+</body>
+</html>
